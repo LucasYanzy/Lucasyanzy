@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Most used languages</title>
+<desc id="d">TypeScript 50.0%, JavaScript 19.5%, Python 11.4%, CSS 10.7%, HTML 6.9%, Vue 0.9%, C++ 0.7%, Dockerfile 0.1%</desc>
+<style>
+  .header { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #00f3ff; animation: fade .8s ease-in-out forwards }
+  .lang { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9 }
+  .item { opacity: 0; animation: rise .4s ease-out forwards }
+  .seg { transform-box: fill-box; transform-origin: left center; transform: scaleX(0);
+          animation: grow .7s ease-out forwards }
+  @keyframes grow { to { transform: scaleX(1) } }
+  @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+  @keyframes pop { from { opacity: 0; transform: scale(.6) } to { opacity: 1; transform: scale(1) } }
+  @media (prefers-reduced-motion: reduce) { * { animation-duration: 0s !important; animation-delay: 0s !important } }
+</style>
+<rect x="0.5" y="0.5" width="494" height="189" rx="11.5" fill="#0a0a0f" stroke="#0b3a40"/>
+<text class="header" x="25" y="35">Most Used Languages</text>
+<clipPath id="bar"><rect x="25" y="52" width="445" height="8" rx="4"/></clipPath>
+<rect x="25" y="52" width="445" height="8" rx="4" fill="#0b3a40"/>
+<g clip-path="url(#bar)">
+  <rect class="seg" style="animation-delay: 200ms" x="25.00" y="52" width="222.96" height="8" fill="#3178c6"/>
+  <rect class="seg" style="animation-delay: 290ms" x="247.46" y="52" width="87.08" height="8" fill="#f1e05a"/>
+  <rect class="seg" style="animation-delay: 380ms" x="334.04" y="52" width="51.34" height="8" fill="#3572A5"/>
+  <rect class="seg" style="animation-delay: 470ms" x="384.88" y="52" width="47.92" height="8" fill="#663399"/>
+  <rect class="seg" style="animation-delay: 560ms" x="432.29" y="52" width="31.01" height="8" fill="#e34c26"/>
+  <rect class="seg" style="animation-delay: 650ms" x="462.80" y="52" width="4.49" height="8" fill="#41b883"/>
+  <rect class="seg" style="animation-delay: 740ms" x="466.79" y="52" width="3.43" height="8" fill="#f34b7d"/>
+  <rect class="seg" style="animation-delay: 830ms" x="469.72" y="52" width="0.78" height="8" fill="#384d54"/>
+</g>
+<g transform="translate(25, 85)"><g class="item" style="animation-delay: 450ms"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text class="lang" x="17" y="0">TypeScript 49.99%</text></g></g>
+<g transform="translate(255, 85)"><g class="item" style="animation-delay: 530ms"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text class="lang" x="17" y="0">JavaScript 19.46%</text></g></g>
+<g transform="translate(25, 110)"><g class="item" style="animation-delay: 610ms"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text class="lang" x="17" y="0">Python 11.42%</text></g></g>
+<g transform="translate(255, 110)"><g class="item" style="animation-delay: 690ms"><circle cx="5" cy="-4" r="5" fill="#663399"/><text class="lang" x="17" y="0">CSS 10.66%</text></g></g>
+<g transform="translate(25, 135)"><g class="item" style="animation-delay: 770ms"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text class="lang" x="17" y="0">HTML 6.86%</text></g></g>
+<g transform="translate(255, 135)"><g class="item" style="animation-delay: 850ms"><circle cx="5" cy="-4" r="5" fill="#41b883"/><text class="lang" x="17" y="0">Vue 0.90%</text></g></g>
+<g transform="translate(25, 160)"><g class="item" style="animation-delay: 930ms"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text class="lang" x="17" y="0">C++ 0.66%</text></g></g>
+<g transform="translate(255, 160)"><g class="item" style="animation-delay: 1010ms"><circle cx="5" cy="-4" r="5" fill="#384d54"/><text class="lang" x="17" y="0">Dockerfile 0.06%</text></g></g>
+</svg>
