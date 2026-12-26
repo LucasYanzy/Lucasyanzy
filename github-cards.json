@@ -1,0 +1,60 @@
+{
+  "login": "LucasYanzy",
+  "name": "LucasYanzy",
+  "stars": 7,
+  "commits": 848,
+  "prs": 163,
+  "issues": 6,
+  "reviews": 1,
+  "contributed_to": 4,
+  "followers": 2,
+  "rank": "B",
+  "percentile": 53.33,
+  "total_contributions": 1031,
+  "first_contribution": "2023-06-27",
+  "current_streak": [
+    0,
+    "2026-12-26",
+    "2026-12-26"
+  ],
+  "longest_streak": [
+    5,
+    "2026-12-01",
+    "2026-12-05"
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "pct": 50.34
+    },
+    {
+      "name": "JavaScript",
+      "pct": 19.22
+    },
+    {
+      "name": "Python",
+      "pct": 11.22
+    },
+    {
+      "name": "CSS",
+      "pct": 10.94
+    },
+    {
+      "name": "HTML",
+      "pct": 6.69
+    },
+    {
+      "name": "Vue",
+      "pct": 0.88
+    },
+    {
+      "name": "C++",
+      "pct": 0.65
+    },
+    {
+      "name": "Dockerfile",
+      "pct": 0.07
+    }
+  ],
+  "rendered_at": "2026-12-26T17:48:30Z"
+}
